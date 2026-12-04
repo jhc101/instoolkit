@@ -507,7 +507,7 @@ function renderResult(module, result) {
   } else if (module === 'giftTax') {
     html = `<div class="big-result">NT$ ${result.taxAmount.toLocaleString()}</div>
       <p class="sub">課稅淨額 ${result.taxableBase.toLocaleString()} 元・適用稅率 ${result.taxRatePercent}%・累進差額 ${result.progressiveDiff.toLocaleString()} 元</p>
-      <div class="alert-box">${result.lawNote}<div class="alert-source">法源：遺產及贈與稅法第19、22條</div></div>
+      <div class="alert-box">${result.lawNote}<div class="alert-source">法源：遺產及贈與稅法第19、22條（民國116年起適用）</div></div>
       <div class="alert-box">${result.scopeNote}<div class="alert-source">試算說明</div></div>`;
   } else if (module === 'lifeInsuranceNeed') {
     html = `<div class="big-result">NT$ ${result.total.toLocaleString()}</div>
@@ -653,8 +653,3 @@ document.getElementById('copyBtn').addEventListener('click', () => {
 </script>
 </body>
 </html>
-
-
-
-
-
